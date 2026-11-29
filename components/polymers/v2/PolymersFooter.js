@@ -28,9 +28,8 @@ export default function PolymersFooter() {
   ];
 
   const locationLinks = [
-    { name: 'PTFE Supplier — Delhi NCR', path: '/polymers/ptfe-supplier-gurugram' },
-    { name: 'PTFE Supplier — Delhi', path: '/polymers/ptfe-supplier-delhi' },
-    { name: 'PTFE Supplier — India', path: '/polymers/ptfe-supplier-india' },
+    { name: 'PTFE Supplier — Delhi', path: '/ptfe-supplier-delhi' },
+    { name: 'PTFE Supplier — India', path: '/ptfe-supplier-india' },
     { name: 'Pharmaceutical Industry', path: '/polymers/industries/pharmaceutical' },
     { name: 'Chemical Processing', path: '/polymers/industries/chemical-processing' },
     { name: 'Oil & Gas Industry', path: '/polymers/industries/oil-and-gas' },

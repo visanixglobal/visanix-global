@@ -163,7 +163,7 @@ export default function EngineeringPlasticsPage() {
       {
         "@type": "Question",
         "name": "Where is Visanix Global located and what areas do you supply?",
-        "acceptedAnswer": { "@type": "Answer", "text": "Visanix Global is based in Delhi NCR, Haryana and supplies engineering plastics to customers across India including Delhi NCR, Mumbai, Pune, Chennai, Hyderabad, and Bangalore." }
+        "acceptedAnswer": { "@type": "Answer", "text": "Visanix Global is based in Paschim Vihar, New Delhi and supplies engineering plastics to customers across India including Delhi NCR, Mumbai, Pune, Chennai, Hyderabad, and Bangalore." }
       },
     ]
   }
@@ -306,7 +306,7 @@ export default function EngineeringPlasticsPage() {
                 },
                 {
                   q: 'Where is Visanix Global located and what areas do you supply?',
-                  a: 'Visanix Global is based in Delhi NCR, Haryana and supplies engineering plastics to customers across India including Delhi NCR, Mumbai, Pune, Chennai, Hyderabad, and Bangalore.'
+                  a: 'Visanix Global is based in Paschim Vihar, New Delhi and supplies engineering plastics to customers across India including Delhi NCR, Mumbai, Pune, Chennai, Hyderabad, and Bangalore.'
                 },
               ].map((faq, i) => (
                 <div key={i} className="glass-card" style={{ padding: '1.75rem 2rem' }}>

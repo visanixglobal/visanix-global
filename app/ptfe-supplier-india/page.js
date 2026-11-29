@@ -24,16 +24,16 @@ export default function PTFESupplierIndia() {
         "@context": "https://schema.org",
         "@type": "LocalBusiness",
         "name": "Visanix Global",
-        "description": "PTFE supplier across India, headquartered in Gurugram, Haryana",
+        "description": "PTFE supplier across India, based in Paschim Vihar, New Delhi",
         "url": "https://www.visanixglobal.com",
         "telephone": "+91-9667445766",
         "email": "sahil@visanixglobal.com",
         "address": {
             "@type": "PostalAddress",
-            "streetAddress": "LGF-72, Sector 30",
-            "addressLocality": "Gurugram",
-            "addressRegion": "Haryana",
-            "postalCode": "122022",
+            "streetAddress": "B-1/192, Paschim Vihar",
+            "addressLocality": "New Delhi",
+            "addressRegion": "Delhi",
+            "postalCode": "110063",
             "addressCountry": "IN"
         },
         "geo": { "@type": "GeoCoordinates", "latitude": 28.4595, "longitude": 77.0266 },
@@ -82,16 +82,16 @@ export default function PTFESupplierIndia() {
     }
 
     const products = [
-        { name: 'PTFE Virgin Rod', href: '/products/ptfe-rod' },
-        { name: 'PTFE Skived Sheet', href: '/products/ptfe-sheet-skived' },
-        { name: 'PTFE Moulded Sheet', href: '/products/ptfe-sheet-moulded' },
-        { name: 'PTFE Tube', href: '/products/ptfe-tube' },
-        { name: 'PTFE Gasket', href: '/products/ptfe-gasket' },
-        { name: 'PTFE Tape', href: '/products/ptfe-tape' },
-        { name: 'PTFE Bush', href: '/products/ptfe-bush' },
-        { name: 'PTFE Gland Packing', href: '/products/ptfe-gland' },
-        { name: 'PTFE Ring', href: '/products/ptfe-ring' },
-        { name: 'Custom PTFE Components', href: '/contact' },
+        { name: 'PTFE Virgin Rod', href: '/polymers/products/ptfe-rod' },
+        { name: 'PTFE Skived Sheet', href: '/polymers/products/ptfe-sheet-skived' },
+        { name: 'PTFE Moulded Sheet', href: '/polymers/products/ptfe-sheet-moulded' },
+        { name: 'PTFE Tube', href: '/polymers/products/ptfe-tube' },
+        { name: 'PTFE Gasket', href: '/polymers/products/ptfe-gasket' },
+        { name: 'PTFE Tape', href: '/polymers/products/ptfe-tape' },
+        { name: 'PTFE Bush', href: '/polymers/products/ptfe-bush' },
+        { name: 'PTFE Gland Packing', href: '/polymers/products/ptfe-gland' },
+        { name: 'PTFE Ring', href: '/polymers/products/ptfe-ring' },
+        { name: 'Custom Machined PTFE Components', href: '/polymers/products/custom-ptfe-components' },
     ]
 
     const cities = ['Mumbai', 'Delhi', 'Bengaluru', 'Chennai', 'Hyderabad', 'Pune', 'Ahmedabad', 'Kolkata', 'Surat', 'Jaipur', 'Gurugram', 'Noida', 'Faridabad', 'Chandigarh', 'Ludhiana']
@@ -107,7 +107,7 @@ export default function PTFESupplierIndia() {
                     <div className="bg-dots" style={{ position: 'absolute', top: 0, left: 0, width: '100%', height: '100%' }}></div>
                     <div className="container" style={{ position: 'relative', zIndex: 2 }}>
                         <nav style={{ marginBottom: '1.5rem', fontSize: '0.85rem', opacity: 0.7 }}>
-                            <Link href="/" style={{ color: 'white', textDecoration: 'none' }}>Home</Link>
+                            <Link href="/polymers" style={{ color: 'white', textDecoration: 'none' }}>Home</Link>
                             <span style={{ margin: '0 0.5rem' }}>›</span>
                             <span style={{ color: 'var(--accent)' }}>PTFE Supplier in India</span>
                         </nav>
@@ -116,7 +116,7 @@ export default function PTFESupplierIndia() {
                             PTFE Supplier in <span className="gradient-text">India</span>
                         </h1>
                         <p style={{ color: 'rgba(255,255,255,0.75)', maxWidth: '650px', fontSize: '1.1rem', lineHeight: '1.7', fontFamily: 'var(--font-outfit), sans-serif' }}>
-                            Visanix Global is a B2B specialty PTFE and engineering materials trading company headquartered in Gurugram, Haryana. We supply high-performance PTFE products to chemical plants, pharmaceutical manufacturers, and industrial OEM manufacturers across India and internationally.
+                            Visanix Global is a B2B specialty PTFE and engineering materials trading company based in Paschim Vihar, New Delhi. We supply high-performance PTFE products to chemical plants, pharmaceutical manufacturers, and industrial OEM manufacturers across India and internationally.
                         </p>
                     </div>
                 </section>
@@ -127,7 +127,7 @@ export default function PTFESupplierIndia() {
                         <div style={{ marginBottom: '4rem' }}>
                             <h2 style={{ fontSize: '2rem', marginBottom: '1.5rem' }}>About <span style={{ color: 'var(--accent)' }}>Visanix Global</span></h2>
                             <p style={{ fontSize: '1rem', lineHeight: '1.8', color: 'var(--text-main)', maxWidth: '800px', fontFamily: 'var(--font-outfit), sans-serif' }}>
-                                Visanix Global is a trusted <strong>PTFE and Teflon supplier in India</strong>, headquartered in Sector 30, Gurugram, Haryana. As a leading <strong>virgin PTFE supplier in India</strong> and <strong>filled PTFE grades supplier</strong>, we supply rods, sheets, tubes, gaskets, bushes, rings, gland packing, and custom machined components to B2B customers across India. Our pan-India supply network covers all major industrial hubs including Mumbai, Chennai, Pune, Ahmedabad, Hyderabad, Bengaluru, Kolkata, and the entire Delhi NCR region. We also export internationally. As a <strong>fluoropolymer supplier in India</strong>, our customers include chemical processing plants, pharmaceutical manufacturers, food processing units, oil and gas companies, and industrial OEM manufacturers who require precision-grade engineering plastics with full material traceability and competitive pricing.
+                                Visanix Global is a trusted <strong>PTFE and Teflon supplier in India</strong>, based in Paschim Vihar, New Delhi. As a leading <strong>virgin PTFE supplier in India</strong> and <strong>filled PTFE grades supplier</strong>, we supply rods, sheets, tubes, gaskets, bushes, rings, gland packing, and custom machined components to B2B customers across India. Our pan-India supply network covers all major industrial hubs including Mumbai, Chennai, Pune, Ahmedabad, Hyderabad, Bengaluru, Kolkata, and the entire Delhi NCR region. We also export internationally. As a <strong>fluoropolymer supplier in India</strong>, our customers include chemical processing plants, pharmaceutical manufacturers, food processing units, oil and gas companies, and industrial OEM manufacturers who require precision-grade engineering plastics with full material traceability and competitive pricing.
                             </p>
                         </div>
 
@@ -186,8 +186,8 @@ export default function PTFESupplierIndia() {
                             <div className="glass-card" style={{ padding: '2.5rem', maxWidth: '500px' }}>
                                 <p style={{ fontWeight: '800', fontSize: '1.1rem', color: 'var(--primary)', marginBottom: '1rem', fontFamily: 'var(--font-outfit), sans-serif' }}>Visanix Global</p>
                                 <address style={{ fontStyle: 'normal', lineHeight: '2', fontSize: '0.95rem', color: 'var(--text-main)', fontFamily: 'var(--font-outfit), sans-serif' }}>
-                                    LGF-72, Sector 30<br />
-                                    Gurugram, Haryana 122022<br />
+                                    B-1/192, Paschim Vihar<br />
+                                    New Delhi 110063<br />
                                     Phone: <a href="tel:+919667445766" style={{ color: 'var(--primary)', fontWeight: '700' }}>+91 9667445766</a><br />
                                     Email: <a href="mailto:sahil@visanixglobal.com" style={{ color: 'var(--primary)', fontWeight: '700' }}>sahil@visanixglobal.com</a><br />
                                     Website: <a href="https://www.visanixglobal.com" style={{ color: 'var(--primary)', fontWeight: '700' }}>www.visanixglobal.com</a>
@@ -218,7 +218,7 @@ export default function PTFESupplierIndia() {
                             <p style={{ color: 'rgba(255,255,255,0.7)', maxWidth: '500px', margin: '0 auto 2rem', fontFamily: 'var(--font-outfit), sans-serif' }}>
                                 Tell us your PTFE requirement and delivery location. We will respond within 24 hours with pricing and availability.
                             </p>
-                            <Link href="/contact" className="btn btn-primary" style={{ padding: '1rem 3rem' }}>Request a Quote</Link>
+                            <Link href="/polymers/contact" className="btn btn-primary" style={{ padding: '1rem 3rem' }}>Request a Quote</Link>
                         </div>
 
                     </div>

@@ -22,7 +22,7 @@ const ptfeProducts = [
   { title: 'PTFE GASKET', slug: 'ptfe-gasket', image: '/ptfe gasket.jfif', specs: [{ label: 'Custom Cutting', value: 'As per drawings' }, { label: 'Thickness', value: '1mm - 5mm' }] },
   { title: 'PTFE RING', slug: 'ptfe-ring', image: '/ptfe ring.jfif', specs: [{ label: 'Types', value: 'Back-up, O-Rings, V-Rings' }, { label: 'Sizing', value: 'Standard & Custom' }] },
   { title: 'PTFE TAPE', slug: 'ptfe-tape', image: '/ptfe tape.jfif', specs: [{ label: 'Standard Width', value: '12mm, 19mm' }, { label: 'Roll Length', value: '7mtr, 10mtr, 12mtr' }] },
-  { title: 'PTFE CUSTOM', subtitle: 'Tailored Solutions', slug: null, image: '/ptfe custom.jfif', specs: [{ label: 'Customization Options', value: 'Tailored dimensions, materials, finishes' }, { label: 'Lead Time', value: '2-6 weeks' }] }
+  { title: 'CUSTOM MACHINED PTFE COMPONENTS', slug: 'custom-ptfe-components', image: '/ptfe custom.jfif', specs: [{ label: 'Customization Options', value: 'Tailored dimensions, materials, finishes' }, { label: 'Lead Time', value: '2-6 weeks' }] }
 ];
 
 const rubberProducts = [

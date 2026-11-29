@@ -1,8 +1,8 @@
-"use client";
 import Link from 'next/link';
-import Image from 'next/image';
+import { productData } from './productData';
+import sheetStyles from '@/app/polymers/products/ptfe-sheet-comparison/sheets.module.css';
 
-export default function ProductPageClient({ product, brand = 'Visanix Global', basePath = '' }) {
+export default function ProductDetails({ product, brand = 'Visanix Global', basePath = '' }) {
     return (
         <div className="reveal">
             {/* Hero */}
@@ -52,18 +52,36 @@ export default function ProductPageClient({ product, brand = 'Visanix Global', b
                             <h2 style={{ fontSize: '1.8rem', marginBottom: '1.5rem' }}>
                                 Specifications & <span style={{ color: 'var(--accent)' }}>Details</span>
                             </h2>
-                            <div style={{ display: 'flex', flexDirection: 'column', gap: '1rem' }}>
-                                {product.specs.map((spec, i) => (
-                                    <div key={i} className="glass-card" style={{ padding: '1.25rem 1.5rem', display: 'flex', justifyContent: 'space-between', alignItems: 'flex-start', gap: '1rem', flexWrap: 'wrap' }}>
-                                        <span style={{ fontSize: '0.75rem', fontWeight: '800', textTransform: 'uppercase', letterSpacing: '1px', color: 'var(--text-muted)', fontFamily: 'var(--font-outfit), sans-serif' }}>
-                                            {spec.label}
-                                        </span>
-                                        <span style={{ fontSize: '1rem', fontWeight: '700', color: 'var(--primary)', fontFamily: 'var(--font-outfit), sans-serif', textAlign: 'right' }}>
-                                            {spec.value}
-                                        </span>
+                            {product.sheetApplication ? (
+                                <>
+                                    <div className={sheetStyles.tableWrap}>
+                                        <table className={sheetStyles.table} aria-label={`${product.title} specifications`}>
+                                            <tbody>
+                                                {product.specs.map(({ label, value }) => (
+                                                    <tr key={label}><th scope="row">{label}</th><td>{value}</td></tr>
+                                                ))}
+                                            </tbody>
+                                        </table>
                                     </div>
-                                ))}
-                            </div>
+                                    <div className={sheetStyles.links}>
+                                        <Link href="/polymers/products/ptfe-sheet-comparison">Compare skived and moulded sheets</Link>
+                                        <Link href="/polymers/products/ptfe-sheet-comparison#weight-estimator">Estimate sheet weight</Link>
+                                    </div>
+                                </>
+                            ) : (
+                                <div style={{ display: 'flex', flexDirection: 'column', gap: '1rem' }}>
+                                    {product.specs.map((spec, i) => (
+                                        <div key={i} className="glass-card" style={{ padding: '1.25rem 1.5rem', display: 'flex', justifyContent: 'space-between', alignItems: 'flex-start', gap: '1rem', flexWrap: 'wrap' }}>
+                                            <span style={{ fontSize: '0.75rem', fontWeight: '800', textTransform: 'uppercase', letterSpacing: '1px', color: 'var(--text-muted)', fontFamily: 'var(--font-outfit), sans-serif' }}>
+                                                {spec.label}
+                                            </span>
+                                            <span style={{ fontSize: '1rem', fontWeight: '700', color: 'var(--primary)', fontFamily: 'var(--font-outfit), sans-serif', textAlign: 'right' }}>
+                                                {spec.value}
+                                            </span>
+                                        </div>
+                                    ))}
+                                </div>
+                            )}
                         </div>
                     </div>
 
@@ -141,6 +159,21 @@ export default function ProductPageClient({ product, brand = 'Visanix Global', b
                         </div>
                     )}
 
+                    <nav aria-label="PTFE buying resources" style={{ marginTop: '3rem' }}>
+                        <h2 style={{ fontSize: '1.5rem', marginBottom: '1rem' }}>PTFE buying resources</h2>
+                        <ul style={{ display: 'flex', flexWrap: 'wrap', gap: '0.75rem 2rem', paddingLeft: '1.25rem' }}>
+                            <li><Link href="/polymers/products/ptfe-grades">Compare PTFE grades</Link></li>
+                            {product.relatedProduct && (
+                                <li>
+                                    <Link href={`/polymers/products/${product.relatedProduct}`}>
+                                        {productData[product.relatedProduct].title}
+                                    </Link>
+                                </li>
+                            )}
+                            <li><Link href="/ptfe-supplier-india">PTFE supply across India</Link></li>
+                        </ul>
+                    </nav>
+
                     {/* CTA */}
                     <div className="glass-card" style={{
                         marginTop: '4rem',
@@ -154,13 +187,13 @@ export default function ProductPageClient({ product, brand = 'Visanix Global', b
                             Need a Quote for {product.title}?
                         </h3>
                         <p style={{ color: 'rgba(255,255,255,0.7)', maxWidth: '500px', margin: '0 auto 2rem', fontFamily: 'var(--font-outfit), sans-serif' }}>
-                            We supply standard and custom sizes. Send us your drawing or requirement and we&apos;ll respond within 24 hours.
+                            {product.quoteDetails || 'Send your required size, PTFE grade, quantity and delivery location for a quote.'}
                         </p>
                         <div style={{ display: 'flex', gap: '1rem', justifyContent: 'center', flexWrap: 'wrap' }}>
-                            <Link href="/contact" className="btn btn-primary" style={{ padding: '1rem 2.5rem' }}>
+                            <Link href={product.sheetApplication ? `/polymers/contact?sheet=${encodeURIComponent(product.title)}#enquiry` : "/polymers/contact"} className="btn btn-primary" style={{ padding: '1rem 2.5rem' }}>
                                 Request Quote
                             </Link>
-                            <Link href="/products" style={{
+                            <Link href="/polymers/products" style={{
                                 padding: '1rem 2.5rem',
                                 border: '2px solid rgba(255,255,255,0.3)',
                                 borderRadius: '8px',

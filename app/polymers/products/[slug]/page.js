@@ -1,6 +1,6 @@
 import { notFound } from 'next/navigation'
 import { productData } from '@/app/products/[slug]/productData'
-import ProductPageClient from '@/app/products/[slug]/ProductPageClient'
+import ProductDetails from '@/app/products/[slug]/ProductDetails'
 
 export async function generateStaticParams() {
   return Object.keys(productData).map((slug) => ({ slug }))
@@ -12,12 +12,12 @@ export async function generateMetadata({ params }) {
   return {
     title: product.metaTitle,
     description: product.metaDescription,
-    keywords: `${product.title} supplier India, ${product.title} price India, buy ${product.title} Delhi, PTFE products supplier Delhi NCR`,
     alternates: { canonical: `https://www.visanixglobal.com/polymers/products/${params.slug}` },
     openGraph: {
       title: product.metaTitle,
       description: product.metaDescription,
       url: `https://www.visanixglobal.com/polymers/products/${params.slug}`,
+      images: [{ url: product.image, alt: product.imageAlt }],
     },
   }
 }
@@ -42,22 +42,20 @@ export default function PolymersProductSlug({ params }) {
     name: product.title,
     description: product.metaDescription,
     image: product.image ? `https://www.visanixglobal.com${product.image}` : 'https://www.visanixglobal.com/og-image.png',
-    brand: { '@type': 'Brand', name: 'Visanix Polymers' },
-    manufacturer: { '@type': 'Organization', name: 'Visanix Polymers', url: 'https://www.visanixglobal.com/polymers' },
-    offers: {
-      '@type': 'Offer',
-      availability: 'https://schema.org/InStock',
-      priceCurrency: 'INR',
-      seller: { '@type': 'Organization', name: 'Visanix Polymers' },
-      areaServed: { '@type': 'Country', name: 'India' },
-    },
+    url: breadcrumbJsonLd.itemListElement[2].item,
+    sku: product.sku,
+    additionalProperty: product.specs.map(({ label, value }) => ({
+      '@type': 'PropertyValue',
+      name: label,
+      value,
+    })),
   }
 
   return (
     <>
       <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(breadcrumbJsonLd) }} />
       <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(productJsonLd) }} />
-      <ProductPageClient product={product} brand="Visanix Polymers" basePath="/polymers" />
+      <ProductDetails product={product} brand="Visanix Polymers" basePath="/polymers" />
     </>
   )
 }

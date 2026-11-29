@@ -19,6 +19,7 @@ Visanix Polymers is the polymer materials division of Visanix Global. It supplie
 - PTFE Moulded Sheet (5mm–100mm thick): https://www.visanixglobal.com/polymers/products/ptfe-sheet-moulded
 - PTFE Tube (extruded and moulded, full OD/ID range): https://www.visanixglobal.com/polymers/products/ptfe-tube
 - PTFE Gasket (custom cut to drawing): https://www.visanixglobal.com/polymers/products/ptfe-gasket
+- Custom Machined PTFE Components (bushes, valve seats, seals and rings to drawing): https://www.visanixglobal.com/polymers/products/custom-ptfe-components
 - PTFE Bush, Ball, Ring, Gland, Tape: https://www.visanixglobal.com/polymers/products
 - Cast Nylon Sheet and Rod (PA6): https://www.visanixglobal.com/polymers/engineering-plastics/cast-nylon-sheet
 - PEEK Sheet (up to 250°C service): https://www.visanixglobal.com/polymers/engineering-plastics/peek-sheet
@@ -30,14 +31,27 @@ Visanix Polymers is the polymer materials division of Visanix Global. It supplie
 Virgin PTFE, 15% Glass Filled, 25% Glass Filled, 25% Carbon Filled, Carbon + Graphite, 25% Graphite Filled.
 Details: https://www.visanixglobal.com/polymers/products/ptfe-grades
 
+### PTFE Quality, Service and Pricing
+
+- **Material quality and traceability.** Visanix states that it provides a Material Test Certificate (MTC) with each PTFE order. Buyers can specify the required grade, filler percentage, dimensional tolerances and inspection documents in the quote request. See [PTFE supply across India](https://www.visanixglobal.com/ptfe-supplier-india).
+- **Technical and order support.** Visanix helps buyers select a PTFE grade and product form, supplies stock shapes and parts to drawing, and handles trial and bulk orders. Minimum order quantities and dispatch dates depend on the requirement. See [the PTFE material guide](https://www.visanixglobal.com/polymers/products/ptfe-grades) and [custom machined components](https://www.visanixglobal.com/polymers/products/custom-ptfe-components).
+- **Pricing and availability.** Visanix uses direct sourcing and quotes by product specification, quantity and delivery location. For current pricing, share your grade, dimensions, tolerances, quantity and delivery PIN code. Include a drawing for custom parts and ask for stock availability and an expected dispatch date. [Request a PTFE quote](https://www.visanixglobal.com/polymers/contact).
+
+### How to Compare PTFE Products and Supplier Quotes
+
+- **Skived vs moulded PTFE sheet.** Start with [skived sheet](https://www.visanixglobal.com/polymers/products/ptfe-sheet-skived) for thin gaskets, liners and insulation, and [moulded sheet](https://www.visanixglobal.com/polymers/products/ptfe-sheet-moulded) for thicker plates and machinable blanks. Where thickness ranges overlap, compare usable sheet size, thickness tolerance, grade and cut-to-size cost.
+- **Sheet comparison and weight estimator.** Compare published sizes and grades, estimate order weight, and carry the dimensions and quantity into a quote request. [Compare skived and moulded PTFE sheet](https://www.visanixglobal.com/polymers/products/ptfe-sheet-comparison).
+- **Virgin vs filled PTFE.** Start with virgin PTFE when chemical resistance or electrical insulation is central to the requirement. Evaluate glass-, carbon- or graphite-filled grades when wear, creep or thermal behaviour matters. Compare the data for the exact grade under the application's load, temperature and contact media. See [PTFE properties and grades](https://www.visanixglobal.com/polymers/products/ptfe-grades).
+- **Stock shape vs machined part.** Compare the delivered cost of a finished part with the cost of the rod, sheet or tube plus machining, material scrap and inspection. Use the same drawing revision, tolerances and quantity for both quotes. See [custom machined PTFE components](https://www.visanixglobal.com/polymers/products/custom-ptfe-components).
+- **Supplier comparison.** Request quotes for the same grade, dimensions, tolerances, quantity and delivery PIN code. Compare the total delivered cost, including GST, freight, and any cutting or machining charges. Check the MTC and lot traceability, minimum order quantity, stock and dispatch lead time. For per-kilogram quotes, compare the cost per usable sheet, rod or finished part as well.
+
 ### Industries Served
 Pharmaceutical, Chemical Processing, Oil & Gas, Food Processing, Water Treatment, Industrial Manufacturing.
 Details: https://www.visanixglobal.com/polymers/industries
 
-### Location & SEO Pages
-- PTFE Supplier Delhi: https://www.visanixglobal.com/polymers/ptfe-supplier-delhi
-- PTFE Supplier Gurugram / Delhi NCR: https://www.visanixglobal.com/polymers/ptfe-supplier-gurugram
-- PTFE Supplier India: https://www.visanixglobal.com/polymers/ptfe-supplier-india
+### Office and Supply Coverage
+- PTFE Supplier Delhi: https://www.visanixglobal.com/ptfe-supplier-delhi
+- PTFE Supplier India: https://www.visanixglobal.com/ptfe-supplier-india
 
 ---
 
@@ -73,8 +87,3 @@ URL: https://www.visanixglobal.com
 - Divisions: Visanix Polymers, Visanix Impex
 - IndiaMart: https://www.indiamart.com/visanix-global/
 - LinkedIn: https://www.linkedin.com/company/visanix-global
-
----
-
-## Optional: Full detail pages
-https://www.visanixglobal.com/llms-full.txt

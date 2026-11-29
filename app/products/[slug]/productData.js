@@ -1,5 +1,7 @@
 export const productData = {
     'ptfe-rod': {
+        quoteDetails: 'Include the rod diameter, cut length, grade and quantity. Specify diameter tolerance and any machining allowance if the rod will be used as a blank.',
+        relatedProduct: 'ptfe-bush',
         title: 'PTFE Rod',
         teflonName: 'Teflon Rod',
         teflonNote: 'PTFE rods are also commonly referred to as Teflon rods. Teflon is a brand name for PTFE (polytetrafluoroethylene) originally developed by DuPont. Whether you search for a Teflon rod or a PTFE rod, Visanix Global supplies both virgin and filled grades from Delhi NCR across India.',
@@ -35,6 +37,9 @@ export const productData = {
     },
 
     'ptfe-sheet-skived': {
+        sheetApplication: 'Thin gaskets, liners and electrical insulation',
+        quoteDetails: 'Include the sheet thickness, width, length and quantity. For cut gaskets or liners, attach a dimensioned drawing or DXF and specify the thickness tolerance.',
+        relatedProduct: 'ptfe-sheet-moulded',
         title: 'PTFE Skived Sheet',
         teflonName: 'Teflon Skived Sheet',
         teflonNote: 'PTFE skived sheets are also known as Teflon sheets. Teflon is the widely recognised brand name for PTFE. Whether you are searching for a Teflon sheet or a PTFE skived sheet, Visanix Global supplies precision skived grades in widths up to 2 metres across India.',
@@ -52,6 +57,7 @@ export const productData = {
             { label: 'Surface Finish', value: 'Smooth (skived process)' },
             { label: 'Grade', value: 'Virgin PTFE' },
             { label: 'Custom Cutting', value: 'Available to drawing' },
+            { label: 'Thickness tolerance', value: 'Confirm for the requested thickness and grade when quoting' },
         ],
         descriptionPoints: [
             { icon: '✂️', heading: 'Skived Process', text: 'Produced by shaving thin layers from a moulded billet, resulting in a smooth, consistent surface ideal for sealing and lining applications.' },
@@ -70,6 +76,9 @@ export const productData = {
     },
 
     'ptfe-sheet-moulded': {
+        sheetApplication: 'Thicker plates, slide pads and machining blanks',
+        quoteDetails: 'Include thickness, length, width, grade and quantity. Specify whether you need a stock slab, cut blank or machined part, and include any critical thickness or flatness tolerance.',
+        relatedProduct: 'ptfe-sheet-skived',
         title: 'PTFE Moulded Sheet',
         teflonName: 'Teflon Moulded Sheet',
         teflonNote: 'PTFE moulded sheets are also referred to as Teflon sheets or Teflon plates. Teflon is the popular brand name for PTFE. Visanix Global supplies compression-moulded PTFE sheets in thicknesses from 5mm to 100mm to customers across India.',
@@ -87,6 +96,7 @@ export const productData = {
             { label: 'Grades Available', value: 'Virgin, Glass Filled, Carbon Filled' },
             { label: 'Manufacturing Method', value: 'Compression Moulded' },
             { label: 'Custom Machining', value: 'Available' },
+            { label: 'Thickness tolerance', value: 'Confirm for the requested thickness and grade when quoting' },
         ],
         descriptionPoints: [
             { icon: '🏗️', heading: 'Structural Applications', text: 'Thick moulded sheets are used for bridge bearings, expansion joints, and structural slide plates where high compressive loads are involved.' },
@@ -105,6 +115,8 @@ export const productData = {
     },
 
     'ptfe-tube': {
+        quoteDetails: 'Include the outside diameter (OD), inside diameter (ID), grade, quantity and required length. Specify coils or straight lengths and note any critical wall thickness or diameter tolerance.',
+        relatedProduct: 'ptfe-bush',
         title: 'PTFE Tubes',
         teflonName: 'Teflon Tube',
         teflonNote: 'PTFE tubes are also commonly called Teflon tubes or Teflon tubing. Teflon is the well-known brand name for PTFE. Visanix Global supplies extruded and moulded PTFE tubes across a full OD/ID range to customers across India.',
@@ -142,14 +154,14 @@ export const productData = {
     'ptfe-bush': {
         title: 'PTFE Bush',
         teflonName: 'Teflon Bush',
-        teflonNote: 'PTFE bushes are also known as Teflon bushes or Teflon bearings. Teflon is the popular brand name for PTFE. Visanix Global manufactures custom PTFE bushes to your OD/ID specifications in virgin and filled grades for customers across India.',
+        teflonNote: 'PTFE bushes are also known as Teflon bushes or Teflon bearings. Teflon is the popular brand name for PTFE. Visanix Global supplies custom PTFE bushes to your OD/ID specifications in virgin and filled grades for customers across India.',
         subtitle: 'Custom Manufactured',
         sku: 'VG-PTFE-BSH',
         mpn: 'VG-PTFE-BSH',
         image: '/ptfe bush.jfif',
         imageAlt: 'PTFE Bush supplier India - Visanix Global',
         heroDescription: 'Precision-machined PTFE bushes for bearing and sliding applications. Manufactured to your OD/ID specifications in virgin and filled grades up to 500mm length.',
-        metaTitle: 'PTFE Bush Manufacturer India | Custom Sizes | Visanix Global',
+        metaTitle: 'PTFE Bush Supplier India | Custom Sizes | Visanix Global',
         metaDescription: 'Custom PTFE bushes manufactured to your drawings by Visanix Global, Delhi NCR. Virgin and filled grades. OD/ID to specification, up to 500mm length.',
         specs: [
             { label: 'OD/ID Ranges', value: 'Custom Manufactured' },
@@ -245,6 +257,8 @@ export const productData = {
     },
 
     'ptfe-gasket': {
+        quoteDetails: 'Include a drawing or flange dimensions, sheet thickness, grade and quantity. For a standard flange, include its standard, nominal size and pressure class.',
+        relatedProduct: 'ptfe-sheet-skived',
         title: 'PTFE Gasket',
         teflonName: 'Teflon Gasket',
         teflonNote: 'PTFE gaskets are also commonly called Teflon gaskets. Teflon is the well-known brand name for PTFE. Visanix Global supplies custom-cut PTFE gaskets to your flange drawings for chemical, pharmaceutical, and food processing pipelines across India.',
@@ -254,7 +268,7 @@ export const productData = {
         image: '/ptfe gasket.jfif',
         imageAlt: 'PTFE Gasket supplier India - Visanix Global',
         heroDescription: 'Custom-cut PTFE gaskets for flanged joints in chemical, pharmaceutical, and food processing pipelines. Cut to your drawings from 1mm to 5mm sheet.',
-        metaTitle: 'PTFE Gasket Manufacturer India | Custom Cut | Visanix Global',
+        metaTitle: 'PTFE Gasket Supplier India | Custom Cut | Visanix Global',
         metaDescription: 'Custom PTFE gaskets cut to your drawings by Visanix Global, Delhi NCR. 1mm–5mm thickness. For chemical, pharma, and food pipelines. Fast turnaround.',
         specs: [
             { label: 'Custom Cutting', value: 'As per drawings / DXF files' },
@@ -347,5 +361,25 @@ export const productData = {
             { q: 'What thread standards is PTFE tape compatible with?', a: 'PTFE tape is compatible with NPT, BSP and metric threaded connections.' },
             { q: 'Do you provide MTC with PTFE tape?', a: 'Yes. Material Test Certificates provided with every order.' },
         ],
+    },
+    'custom-ptfe-components': {
+        title: 'Custom Machined PTFE Components',
+        image: '/ptfe custom.jfif',
+        imageAlt: 'Custom machined PTFE components',
+        heroDescription: 'Visanix supplies custom PTFE components to industrial buyers in India. Send a drawing to request a quote for a bush, seal, valve seat, ring or other precision part.',
+        metaTitle: 'Custom Machined PTFE Components Supplier India',
+        metaDescription: 'Request a quote for custom machined PTFE bushes, valve seats, rings and seals. Send your drawing, grade, tolerances and quantity to Visanix Polymers.',
+        quoteDetails: 'Send a dimensioned drawing with critical tolerances, the PTFE grade or filler percentage, required quantity and delivery location. Include material documentation or inspection requirements in your enquiry.',
+        relatedProduct: 'ptfe-rod',
+        specs: [
+            { label: 'Material options', value: 'Virgin or filled PTFE, subject to part requirements' },
+            { label: 'Part dimensions', value: 'Per approved drawing' },
+            { label: 'Tolerance and documentation', value: 'Confirm at quotation' },
+        ],
+        descriptionPoints: [
+            { icon: '📐', heading: 'Parts to drawing', text: 'For a replacement or repeat order, include the drawing revision and identify the dimensions that affect fit or sealing.' },
+            { icon: '⚙️', heading: 'Material selection', text: 'If the grade is open, share the application, contact media and operating conditions so the grade can be discussed before quoting.' },
+        ],
+        applications: ['Bushes', 'Valve Seats', 'Seals', 'Back-up Rings'],
     },
 };

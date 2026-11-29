@@ -15,12 +15,12 @@ export default function Footer() {
   ];
 
   const productLinks = [
-    { name: 'PTFE Rod', path: '/products/ptfe-rod' },
-    { name: 'PTFE Skived Sheet', path: '/products/ptfe-sheet-skived' },
-    { name: 'PTFE Moulded Sheet', path: '/products/ptfe-sheet-moulded' },
-    { name: 'PTFE Tube', path: '/products/ptfe-tube' },
-    { name: 'PTFE Gasket', path: '/products/ptfe-gasket' },
-    { name: 'PTFE Grades Guide', path: '/products/ptfe-grades' },
+    { name: 'PTFE Rod', path: '/polymers/products/ptfe-rod' },
+    { name: 'PTFE Skived Sheet', path: '/polymers/products/ptfe-sheet-skived' },
+    { name: 'PTFE Moulded Sheet', path: '/polymers/products/ptfe-sheet-moulded' },
+    { name: 'PTFE Tube', path: '/polymers/products/ptfe-tube' },
+    { name: 'PTFE Gasket', path: '/polymers/products/ptfe-gasket' },
+    { name: 'PTFE Grades Guide', path: '/polymers/products/ptfe-grades' },
     { name: 'Cast Nylon Sheet', path: '/engineering-plastics/cast-nylon-sheet' },
     { name: 'Cast Nylon Rod', path: '/engineering-plastics/cast-nylon-rod' },
     { name: 'PEEK Sheet', path: '/engineering-plastics/peek-sheet' },
@@ -28,7 +28,6 @@ export default function Footer() {
   ];
 
   const locationLinks = [
-    { name: 'PTFE Supplier — Delhi NCR', path: '/ptfe-supplier-gurugram' },
     { name: 'PTFE Supplier — Delhi', path: '/ptfe-supplier-delhi' },
     { name: 'PTFE Supplier — India', path: '/ptfe-supplier-india' },
     { name: 'Pharmaceutical Industry', path: '/industries/pharmaceutical' },

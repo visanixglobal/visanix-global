@@ -6,6 +6,16 @@ const nextConfig = {
     async redirects() {
         return [
             {
+                source: '/ptfe-supplier-gurugram',
+                destination: '/ptfe-supplier-delhi',
+                permanent: true,
+            },
+            {
+                source: '/polymers/ptfe-supplier-gurugram',
+                destination: '/ptfe-supplier-delhi',
+                permanent: true,
+            },
+            {
                 source: '/',
                 destination: '/polymers',
                 permanent: false,

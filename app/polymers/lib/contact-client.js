@@ -1,10 +1,31 @@
 "use client";
-import { useState } from 'react';
+import { useEffect, useState } from 'react';
+import { GRADES } from '@/app/calculator/ptfe-weight';
 
 export default function PolymersContactClient() {
   const [isSubmitted, setIsSubmitted] = useState(false);
   const [loading, setLoading] = useState(false);
   const [error, setError] = useState(null);
+
+  const [message, setMessage] = useState('');
+
+  useEffect(() => {
+    const query = new URLSearchParams(window.location.search);
+    const sheet = query.get('sheet');
+    if (sheet === 'PTFE Skived Sheet' || sheet === 'PTFE Moulded Sheet') {
+      setMessage(`Product: ${sheet}\nGrade: \nDimensions (mm): \nThickness tolerance: \nQuantity: \nDelivery PIN code: `);
+      return;
+    }
+
+    const grade = query.get('grade');
+    const dimensions = ['length', 'width', 'thickness'].map(key => Number(query.get(key)));
+    const quantity = Number(query.get('quantity'));
+    if (GRADES.slice(0, 6).some(item => item.name === grade)
+        && dimensions.every(value => Number.isFinite(value) && value > 0)
+        && Number.isSafeInteger(quantity) && quantity > 0) {
+      setMessage(`Product: PTFE sheet\nGrade: ${grade}\nDimensions (length × width × thickness): ${dimensions.join(' × ')} mm\nQuantity: ${quantity}\nThickness tolerance: \nDelivery PIN code: `);
+    }
+  }, []);
 
   const whatsappNumber = "919667445766";
   const whatsappLink = `https://wa.me/${whatsappNumber}?text=Hi Visanix Polymers, I have an enquiry regarding PTFE and engineering plastics.`;
@@ -106,7 +127,7 @@ export default function PolymersContactClient() {
                   <p style={{ color: 'var(--text-muted)', marginBottom: '2rem' }}>
                     Thank you for reaching out to Visanix Polymers. We&apos;ll get back to you within 24 hours.
                   </p>
-                  <button onClick={() => setIsSubmitted(false)} className="btn btn-outline" style={{ fontSize: '0.7rem' }}>
+                  <button onClick={() => { setMessage(''); setIsSubmitted(false); }} className="btn btn-outline" style={{ fontSize: '0.7rem' }}>
                     Send Another Message
                   </button>
                 </div>
@@ -130,7 +151,7 @@ export default function PolymersContactClient() {
                     <h3 style={{ fontSize: '1.6rem' }}>Direct Enquiry</h3>
                     <span style={{ fontSize: '0.7rem', color: 'var(--accent)', fontWeight: '800' }}>24H RESPONSE</span>
                   </div>
-                  <form onSubmit={handleSubmit} style={{ display: 'flex', flexDirection: 'column', gap: '1.5rem' }}>
+                  <form id="enquiry" onSubmit={handleSubmit} style={{ display: 'flex', flexDirection: 'column', gap: '1.5rem' }}>
                     <div style={{ display: 'grid', gridTemplateColumns: 'repeat(auto-fit, minmax(180px, 1fr))', gap: '1.25rem' }}>
                       <div style={{ display: 'flex', flexDirection: 'column', gap: '0.4rem' }}>
                         <label style={{ fontSize: '0.65rem', fontWeight: '800', textTransform: 'uppercase', color: 'var(--text-muted)' }}>Name</label>
@@ -157,7 +178,7 @@ export default function PolymersContactClient() {
                     </div>
                     <div style={{ display: 'flex', flexDirection: 'column', gap: '0.4rem' }}>
                       <label style={{ fontSize: '0.65rem', fontWeight: '800', textTransform: 'uppercase', color: 'var(--text-muted)' }}>Detailed Message</label>
-                      <textarea name="message" required rows="5" placeholder="Describe your material requirements, quantities, specifications..."
+                      <textarea name="message" value={message} onChange={event => setMessage(event.target.value)} required rows="7" placeholder="Describe your material requirements, quantities, specifications..."
                         style={{ padding: '0.85rem', borderRadius: 'var(--radius-sm)', border: '1px solid var(--border)', outline: 'none', resize: 'none', fontSize: '0.9rem', background: 'white' }} />
                     </div>
                     <button type="submit" disabled={loading} className="btn btn-primary" style={{ padding: '1rem', fontSize: '0.75rem', opacity: loading ? 0.7 : 1 }}>

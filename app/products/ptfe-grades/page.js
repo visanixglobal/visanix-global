@@ -1,19 +1,19 @@
 import Link from 'next/link'
 
 export const metadata = {
-    title: 'PTFE Grades & Specifications | Virgin, Glass Filled, Carbon Filled | Visanix Global',
-    description: 'Complete guide to PTFE material grades — Virgin PTFE, 15% & 25% Glass Filled, 25% Carbon Filled, Carbon+Graphite Filled, 25% Graphite Filled. Supplier in Delhi NCR, India.',
+    title: 'PTFE Material Guide | Properties, Uses & Grades',
+    description: 'Learn what PTFE is, where it is used, and how to compare virgin, glass-filled, carbon-filled and graphite-filled PTFE. Explore sheets, rods and tubes.',
     alternates: {
-        canonical: '/products/ptfe-grades',
+        canonical: '/polymers/products/ptfe-grades',
     },
     openGraph: {
-        title: 'PTFE Grades & Specifications | Visanix Global',
+        title: 'PTFE Material Guide | Properties, Uses & Grades',
         description: 'Complete guide to PTFE material grades — Virgin PTFE, Glass Filled, Carbon Filled, Graphite Filled. Supplier in Delhi NCR, India.',
-        url: 'https://www.visanixglobal.com/products/ptfe-grades',
+        url: 'https://www.visanixglobal.com/polymers/products/ptfe-grades',
     },
     twitter: {
         card: 'summary_large_image',
-        title: 'PTFE Grades & Specifications | Visanix Global',
+        title: 'PTFE Material Guide | Properties, Uses & Grades',
         description: 'Complete guide to PTFE material grades — Virgin, Glass Filled, Carbon Filled, Graphite Filled. Supplier in Delhi NCR, India.',
         images: ['https://www.visanixglobal.com/og-image.png'],
     },
@@ -147,9 +147,9 @@ export default function PTFEGradesPage() {
         "@context": "https://schema.org",
         "@type": "BreadcrumbList",
         "itemListElement": [
-            { "@type": "ListItem", "position": 1, "name": "Home", "item": "https://www.visanixglobal.com" },
-            { "@type": "ListItem", "position": 2, "name": "Products", "item": "https://www.visanixglobal.com/products" },
-            { "@type": "ListItem", "position": 3, "name": "PTFE Grades", "item": "https://www.visanixglobal.com/products/ptfe-grades" },
+            { "@type": "ListItem", "position": 1, "name": "Home", "item": "https://www.visanixglobal.com/polymers" },
+            { "@type": "ListItem", "position": 2, "name": "Products", "item": "https://www.visanixglobal.com/polymers/products" },
+            { "@type": "ListItem", "position": 3, "name": "PTFE Grades", "item": "https://www.visanixglobal.com/polymers/products/ptfe-grades" },
         ]
     }
 
@@ -196,18 +196,18 @@ export default function PTFEGradesPage() {
                     <div className="bg-dots" style={{ position: 'absolute', top: 0, left: 0, width: '100%', height: '100%' }}></div>
                     <div className="container" style={{ position: 'relative', zIndex: 2 }}>
                         <nav style={{ marginBottom: '1.5rem', fontSize: '0.85rem', opacity: 0.7 }}>
-                            <Link href="/" style={{ color: 'white', textDecoration: 'none' }}>Home</Link>
+                            <Link href="/polymers" style={{ color: 'white', textDecoration: 'none' }}>Home</Link>
                             <span style={{ margin: '0 0.5rem' }}>›</span>
-                            <Link href="/products" style={{ color: 'white', textDecoration: 'none' }}>Products</Link>
+                            <Link href="/polymers/products" style={{ color: 'white', textDecoration: 'none' }}>Products</Link>
                             <span style={{ margin: '0 0.5rem' }}>›</span>
                             <span style={{ color: 'var(--accent)' }}>PTFE Grades</span>
                         </nav>
                         <span style={{ color: 'var(--accent)', fontWeight: '800', textTransform: 'uppercase', letterSpacing: '3px', fontSize: '0.75rem' }}>Material Science</span>
                         <h1 style={{ color: 'white', fontSize: 'clamp(2.5rem, 5vw, 4rem)', marginTop: '1.25rem', marginBottom: '1.5rem' }}>
-                            PTFE Material <span className="gradient-text">Grades Available</span>
+                            PTFE Material Guide <span className="gradient-text">Properties, Uses &amp; Grades</span>
                         </h1>
                         <p style={{ color: 'rgba(255,255,255,0.75)', maxWidth: '700px', fontSize: '1.1rem', lineHeight: '1.7', fontFamily: 'var(--font-outfit), sans-serif' }}>
-                            Visanix Global supplies all 6 major PTFE grades — also known as Teflon grades — from our Delhi NCR facility across India. Virgin PTFE, glass filled, carbon filled, graphite filled, and dual-filler grades for every industrial application.
+                            Compare virgin and filled PTFE grades and choose a stock shape for your application. Visanix Global supplies PTFE products across India from Paschim Vihar, New Delhi.
                         </p>
                     </div>
                 </section>
@@ -218,14 +218,27 @@ export default function PTFEGradesPage() {
                         {/* Intro */}
                         <div style={{ marginBottom: '4rem', maxWidth: '850px' }}>
                             <h2 style={{ fontSize: '2rem', marginBottom: '1.5rem' }}>
-                                Understanding <span style={{ color: 'var(--accent)' }}>PTFE Grades</span>
+                                What is PTFE?
                             </h2>
                             <p style={{ fontSize: '1rem', lineHeight: '1.9', color: 'var(--text-main)', fontFamily: 'var(--font-outfit), sans-serif', marginBottom: '1rem' }}>
-                                PTFE (polytetrafluoroethylene) — commercially known as Teflon — is available in multiple grades, each engineered for specific performance requirements. Virgin PTFE offers the highest chemical resistance and electrical insulation. Filled grades incorporate additives such as glass fibre, carbon powder, or graphite to enhance mechanical properties like wear resistance, stiffness, and thermal conductivity.
+                                PTFE stands for polytetrafluoroethylene. It is a fluoropolymer valued for its low friction, chemical resistance and electrical insulation. Common industrial uses include gaskets, valve seats, sliding parts and electrical insulators. Teflon is a brand name used for certain fluoropolymer products.
                             </p>
-                            <p style={{ fontSize: '1rem', lineHeight: '1.9', color: 'var(--text-main)', fontFamily: 'var(--font-outfit), sans-serif' }}>
-                                Choosing the right PTFE grade is critical to component performance and service life. Visanix Global supplies all standard PTFE grades as rods, sheets, tubes, and custom machined components. Contact us to discuss grade selection for your specific application.
+                            <p style={{ fontSize: '1rem', lineHeight: '1.9', color: 'var(--text-main)', marginBottom: '1rem' }}>
+                                Virgin PTFE is unfilled. Glass, carbon or graphite fillers can change wear, creep and thermal behaviour. Compare the datasheet for the exact grade against your operating temperature, contact media, load and required tolerances.
                             </p>
+                            <p><a href="https://www.usitc.gov/sites/default/files/publications/701_731/pub5174.pdf">USITC technical background on PTFE resin</a></p>
+                        </div>
+
+                        <div style={{ marginBottom: '4rem', maxWidth: '850px' }}>
+                            <h2 style={{ fontSize: '2rem', marginBottom: '1rem' }}>Which PTFE product should you specify?</h2>
+                            <ul style={{ paddingLeft: '1.5rem', lineHeight: '1.9' }}>
+                                <li>Compare <Link href="/polymers/products/ptfe-sheet-skived">skived PTFE sheet</Link> for thin gaskets and liners with <Link href="/polymers/products/ptfe-sheet-moulded">moulded PTFE sheet</Link> for thicker plates and machining blanks.</li>
+                                <li>Use <Link href="/polymers/products/ptfe-rod">PTFE rod</Link> for turned parts such as valve seats and bushes. Specify diameter, length and machining allowance.</li>
+                                <li>Specify outside diameter, inside diameter and length for <Link href="/polymers/products/ptfe-tube">PTFE tube</Link>.</li>
+                                <li>For <Link href="/polymers/products/custom-ptfe-components">custom machined PTFE components</Link>, send a drawing with the grade, critical tolerances and quantity.</li>
+                            </ul>
+                            <p style={{ marginTop: '1rem' }}><Link href="/polymers/products/ptfe-sheet-comparison">Compare skived and moulded PTFE sheet specifications</Link></p>
+                            <p style={{ marginTop: '1rem' }}><Link href="/ptfe-supplier-india">PTFE supply across India</Link> · <Link href="/ptfe-supplier-delhi">PTFE supply in Delhi NCR</Link></p>
                         </div>
 
                         {/* Grade Cards */}
@@ -350,8 +363,8 @@ export default function PTFEGradesPage() {
                                 Tell us your application, operating temperature, chemical environment, and load conditions. We will recommend the right PTFE grade and supply it from Delhi NCR across India.
                             </p>
                             <div style={{ display: 'flex', gap: '1rem', justifyContent: 'center', flexWrap: 'wrap' }}>
-                                <Link href="/contact" className="btn btn-primary" style={{ padding: '1rem 2.5rem' }}>Request Grade Advice</Link>
-                                <Link href="/products" style={{ padding: '1rem 2.5rem', border: '2px solid rgba(255,255,255,0.3)', borderRadius: '8px', color: 'white', textDecoration: 'none', fontWeight: '700', fontFamily: 'var(--font-outfit), sans-serif', fontSize: '0.9rem' }}>
+                                <Link href="/polymers/contact" className="btn btn-primary" style={{ padding: '1rem 2.5rem' }}>Request Grade Advice</Link>
+                                <Link href="/polymers/products" style={{ padding: '1rem 2.5rem', border: '2px solid rgba(255,255,255,0.3)', borderRadius: '8px', color: 'white', textDecoration: 'none', fontWeight: '700', fontFamily: 'var(--font-outfit), sans-serif', fontSize: '0.9rem' }}>
                                     View All Products
                                 </Link>
                             </div>

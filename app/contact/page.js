@@ -2,7 +2,7 @@ import ContactClient from './contact-client'
 
 export const metadata = {
   title: 'Contact Visanix Global | PTFE Supplier Delhi NCR India',
-  description: 'Get in touch with Visanix Global for PTFE product enquiries, custom orders, and export quotes. Located in Delhi NCR, Haryana. Call or WhatsApp us today.',
+  description: 'Get in touch with Visanix Global for PTFE product enquiries, custom orders, and export quotes. Based in Paschim Vihar, New Delhi. Call or WhatsApp us today.',
   alternates: {
     canonical: '/contact',
   },
@@ -14,7 +14,7 @@ export const metadata = {
   twitter: {
     card: 'summary_large_image',
     title: 'Contact Visanix Global | PTFE Supplier Delhi NCR India',
-    description: 'Contact Visanix Global for PTFE product enquiries. Call +91 9667445766 or email sahil@visanixglobal.com. Office in Sector 30, Delhi NCR, Haryana.',
+    description: 'Contact Visanix Global for PTFE product enquiries. Call +91 9667445766 or email sahil@visanixglobal.com. Office in Paschim Vihar, New Delhi.',
     images: ['https://www.visanixglobal.com/og-image.png'],
   },
 }
@@ -33,10 +33,10 @@ export default function Page() {
       "email": "sahil@visanixglobal.com",
       "address": {
         "@type": "PostalAddress",
-        "streetAddress": "LGF-72/ Sector 30",
-        "addressLocality": "Delhi NCR",
-        "addressRegion": "Haryana",
-        "postalCode": "122022",
+        "streetAddress": "B-1/192, Paschim Vihar",
+        "addressLocality": "New Delhi",
+        "addressRegion": "Delhi",
+        "postalCode": "110063",
         "addressCountry": "IN"
       }
     }

@@ -1,1 +1,1 @@
-export { default } from '@/app/products/ptfe-grades/page'
+export { default, metadata } from '@/app/products/ptfe-grades/page'
