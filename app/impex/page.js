@@ -1,9 +1,9 @@
 import ImpexHome from './lib/page-client'
 
 export const metadata = {
-  title: 'Visanix Impex | Microfiber Towel Wholesale Importer India — Bath, Baby & Cleaning Towels',
-  description: 'Visanix Impex — wholesale microfiber towel importer and supplier in India. Supplying coral-velvet face towels, bath towels, baby hooded towels, car cleaning towels, and kitchen towels to retailers, hotels, and distributors. A division of Visanix Global, New Delhi.',
-  keywords: 'microfiber towel wholesale India, bath towel importer India, coral velvet towel supplier, baby hooded towel wholesale, hotel towel supplier India, cleaning towel importer Delhi, bulk towel supply India, 300 GSM microfiber towel India, 400 GSM bath towel wholesale, 500 GSM bath towel supplier India, microfiber towel wholesale Mumbai, towel importer Bangalore, bath towel supplier Chennai, towel wholesale Hyderabad, microfiber towel distributor Pune',
+  title: 'Visanix Impex | Cotton Terry Towels & Microfiber Textile Supplier India — Bulk Supply',
+  description: 'Visanix Impex — B2B bulk supplier and distributor of cotton terry towels and microfiber cleaning textiles across India. Supplying wholesale, hospitality, automotive, and institutional customers. A division of Visanix Global, New Delhi.',
+  keywords: 'cotton terry towel supplier India, bulk towel supplier India, microfiber towel supplier India, microfiber cleaning cloth supplier, hotel towel supplier India, automotive cleaning towel supplier, wholesale towel distributor India, cotton bath towels wholesale, microfiber car cleaning towels, bulk textile supply India, hospitality towel supplier, institutional towel supply, cotton hand towels wholesale India, microfiber coral fleece towels India',
   alternates: { canonical: 'https://www.visanixglobal.com/impex' },
 }
 
@@ -14,32 +14,32 @@ const faqJsonLd = {
     {
       '@type': 'Question',
       name: 'What towel products does Visanix Impex supply?',
-      acceptedAnswer: { '@type': 'Answer', text: 'Visanix Impex supplies microfiber coral-velvet face towels, microfiber bath towels, polyester bath towels, baby hooded towels, baby washcloths, car cleaning microfiber towels, cotton-gauze kitchen towels, and jacquard patterned towels. All available for wholesale bulk orders.' },
+      acceptedAnswer: { '@type': 'Answer', text: 'Visanix Impex supplies cotton terry towels (bath, hand, face, hotel towels), microfiber automotive cleaning towels (coral fleece, twisted-loop, dual-pile), microfiber household cleaning textiles, microfiber bath and sports towels, and specialised cleaning fabrics. All available for wholesale bulk orders across India.' },
     },
     {
       '@type': 'Question',
-      name: 'What GSM options are available for microfiber towels?',
-      acceptedAnswer: { '@type': 'Answer', text: 'We supply microfiber towels across a full GSM range: face and coral-velvet towels 200–400 GSM, bath towels 300–600 GSM, baby towels 280–400 GSM, car cleaning towels 300–500 GSM, and kitchen towels 150–350 GSM. Custom GSM specifications are available for bulk OEM orders.' },
+      name: 'What is the difference between cotton terry towels and microfiber towels?',
+      acceptedAnswer: { '@type': 'Answer', text: 'Cotton terry towels are traditional absorbent towels ideal for hospitality, household, and retail use. Microfiber towels are synthetic high-performance textiles with superior water absorption, quick-drying properties, and lint-free characteristics, ideal for automotive detailing, sports, and professional cleaning applications.' },
     },
     {
       '@type': 'Question',
-      name: 'What sizes are available for microfiber towels?',
-      acceptedAnswer: { '@type': 'Answer', text: 'We supply towels in sizes 24×24cm, 25×25cm, 30×30cm, 30×40cm, 40×60cm, 56×112cm, 60×120cm, 67×137cm, 70×70cm, 70×135cm, and 70×140cm. Custom sizes are available for OEM orders.' },
+      name: 'Does Visanix Impex manufacture these products?',
+      acceptedAnswer: { '@type': 'Answer', text: 'Visanix Impex is a B2B bulk supplier and sourcing partner. We source cotton terry towels through our established Indian supplier network and microfiber textiles through domestic and international manufacturing partners. We focus on bulk distribution and supply chain management.' },
     },
     {
       '@type': 'Question',
-      name: 'Does Visanix Impex accept custom or OEM towel orders?',
-      acceptedAnswer: { '@type': 'Answer', text: 'Yes. We accept custom size, GSM specification, branding, and packaging orders for hotel chains, retail brands, and distributors. Contact us at sahil@visanixglobal.com or WhatsApp +91 9667445766.' },
+      name: 'What industries does Visanix Impex serve?',
+      acceptedAnswer: { '@type': 'Answer', text: 'We serve wholesalers, distributors, retailers, hospitality businesses (hotels, resorts), automotive businesses (car detailing, washing centers), sports and fitness facilities, institutional buyers, and commercial cleaning companies across India.' },
     },
     {
       '@type': 'Question',
-      name: 'Where does Visanix Impex source its towels?',
-      acceptedAnswer: { '@type': 'Answer', text: 'Visanix Impex sources directly from verified textile manufacturers. We supply wholesale to retailers, distributors, hotel chains, and hospitality businesses across India.' },
+      name: 'What is the minimum order quantity for bulk supply?',
+      acceptedAnswer: { '@type': 'Answer', text: 'Minimum order quantities vary by product category and specification. Contact us at sahil@visanixglobal.com or WhatsApp +91 9667445766 for specific MOQ details and bulk pricing.' },
     },
     {
       '@type': 'Question',
-      name: 'How do I place a wholesale towel order with Visanix Impex?',
-      acceptedAnswer: { '@type': 'Answer', text: 'Contact us via email at sahil@visanixglobal.com, WhatsApp +91 9667445766, or use our enquiry form at https://www.visanixglobal.com/impex/contact. We respond within 24 hours with pricing and availability.' },
+      name: 'How do I request a bulk quotation from Visanix Impex?',
+      acceptedAnswer: { '@type': 'Answer', text: 'Contact us via email at sahil@visanixglobal.com, WhatsApp +91 9667445766, or use our bulk enquiry form at https://www.visanixglobal.com/impex/contact. Provide product details, required quantity, specifications, and delivery location for a detailed quotation.' },
     },
   ],
 }

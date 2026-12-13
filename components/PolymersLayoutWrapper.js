@@ -17,7 +17,7 @@ export default function PolymersLayoutWrapper({ children }) {
         {children}
       </main>
       <PolymersFooter />
-      <WhatsAppButton />
+      <WhatsAppButton message="Hello! I would like to know more about your industrial solutions." />
       {!isCalculator && <ContactPopup />}
     </>
   );

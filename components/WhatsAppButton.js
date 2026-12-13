@@ -3,14 +3,13 @@
 import React from 'react';
 import { FaWhatsapp } from 'react-icons/fa';
 
-const WhatsAppButton = () => {
+const WhatsAppButton = ({ message }) => {
   const phoneNumber = '919667445766';
-  const message =
-    'Hello! I would like to know more about your industrial solutions.';
+  const defaultMessage = 'Hello! I would like to know more about your industrial solutions.';
 
   return (
     <a
-      href={`https://wa.me/${phoneNumber}?text=${encodeURIComponent(message)}`}
+      href={`https://wa.me/${phoneNumber}?text=${encodeURIComponent(message || defaultMessage)}`}
       target="_blank"
       rel="noopener noreferrer"
       aria-label="Contact us on WhatsApp"

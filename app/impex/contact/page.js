@@ -1,9 +1,9 @@
 import ImpexContactClient from '../lib/contact-client'
 
 export const metadata = {
-  title: 'Contact Visanix Impex | Wholesale Towel Enquiries India',
-  description: 'Contact Visanix Impex for wholesale microfiber towel enquiries, bulk pricing, sample requests, and custom OEM orders. Based in New Delhi. Email, call, or WhatsApp — we respond within 24 hours.',
-  keywords: 'contact microfiber towel supplier India, wholesale towel enquiry Delhi, bulk towel order India, Visanix Impex contact, hotel towel supplier contact India',
+  title: 'Contact Visanix Impex | Bulk Towel & Textile Enquiries India',
+  description: 'Contact Visanix Impex for bulk towel and textile enquiries, wholesale pricing, product specifications, and supply availability. Based in New Delhi. Email, call, or WhatsApp for quotations.',
+  keywords: 'contact bulk towel supplier India, wholesale textile enquiry Delhi, cotton towel bulk order India, microfiber towel bulk enquiry, Visanix Impex contact, B2B towel supplier contact India, hotel towel bulk enquiry',
   alternates: { canonical: 'https://www.visanixglobal.com/impex/contact' },
 }
 

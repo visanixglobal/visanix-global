@@ -3,9 +3,9 @@ import Link from 'next/link';
 
 export default function ImpexAboutClient() {
   const pillars = [
-    { title: 'Direct Sourcing', desc: 'We work directly with verified Chinese textile manufacturers, ensuring competitive pricing and consistent quality for Indian wholesale buyers.', icon: '🏭' },
-    { title: 'Reliable Supply', desc: 'Stable inventory and reliable delivery timelines. Whether you need a container load or a smaller trial order, we deliver on time.', icon: '📦' },
-    { title: 'Quality Assured', desc: 'Every product batch is verified for GSM weight, dimensions, stitching, and material composition before it reaches our buyers.', icon: '🛡️' },
+    { title: 'Indian Cotton Network', desc: 'Established sourcing network for cotton terry towels through trusted Indian suppliers. Consistent quality and competitive pricing for hospitality and wholesale markets.', icon: '🏭' },
+    { title: 'International Microfiber Sourcing', desc: 'Expanding microfiber sourcing base through domestic and international manufacturing partners. Professional-grade automotive and cleaning textiles.', icon: '🌍' },
+    { title: 'B2B Supply Focus', desc: 'Professional bulk supply partner serving wholesalers, distributors, hospitality businesses, and institutional buyers. Flexible specifications and reliable delivery.', icon: '📦' },
   ];
 
   return (
@@ -28,8 +28,8 @@ export default function ImpexAboutClient() {
           <h1 style={{ color: 'white', fontSize: 'clamp(3rem, 7vw, 5.5rem)', lineHeight: '1', letterSpacing: '-2px', marginBottom: '1.5rem' }}>
             Visanix <span className="gradient-text">Impex.</span>
           </h1>
-          <p style={{ color: 'rgba(255,255,255,0.75)', fontSize: '1.2rem', maxWidth: '600px', margin: '0 auto 2rem', lineHeight: '1.7', fontFamily: 'var(--font-outfit), sans-serif' }}>
-            The textile import division of Visanix Global — supplying premium microfiber and bath towels wholesale across India.
+          <p style={{ color: 'rgba(255,255,255,0.75)', fontSize: '1.2rem', maxWidth: '700px', margin: '0 auto 2rem', lineHeight: '1.7', fontFamily: 'var(--font-outfit), sans-serif' }}>
+            The towel and textile division of Visanix Global — bulk sourcing and supply of cotton terry towels and microfiber cleaning textiles across India.
           </p>
           <div style={{ width: '60px', height: '3px', background: 'var(--accent)', margin: '0 auto', borderRadius: '10px' }} />
         </div>
@@ -42,9 +42,9 @@ export default function ImpexAboutClient() {
             <div style={{ position: 'relative' }}>
               <div style={{ position: 'absolute', top: '-20px', left: '-20px', width: '100px', height: '100px', borderTop: '4px solid var(--accent)', borderLeft: '4px solid var(--accent)', opacity: 0.3 }} />
               <div style={{ width: '100%', aspectRatio: '4/3', background: 'linear-gradient(135deg, var(--primary), #0a1b3d)', borderRadius: '24px', boxShadow: '0 40px 80px rgba(0,0,0,0.12)', display: 'flex', flexDirection: 'column', alignItems: 'center', justifyContent: 'center', color: 'white', padding: '3rem', textAlign: 'center' }}>
-                <div style={{ fontSize: '5rem', marginBottom: '1.5rem' }}>🧴</div>
-                <h3 style={{ color: 'white', fontSize: '2rem', marginBottom: '0.75rem' }}>Textile Import</h3>
-                <p style={{ color: 'rgba(255,255,255,0.6)', fontFamily: 'var(--font-outfit), sans-serif', lineHeight: '1.7' }}>Microfiber · Coral-Velvet · Bath · Baby · Cleaning</p>
+                <div style={{ fontSize: '5rem', marginBottom: '1.5rem' }}>🏨</div>
+                <h3 style={{ color: 'white', fontSize: '2rem', marginBottom: '0.75rem' }}>B2B Supply</h3>
+                <p style={{ color: 'rgba(255,255,255,0.6)', fontFamily: 'var(--font-outfit), sans-serif', lineHeight: '1.7' }}>Cotton Terry · Microfiber · Hospitality · Automotive · Institutional</p>
                 <div style={{ display: 'inline-flex', alignItems: 'center', gap: '0.5rem', background: 'rgba(232,160,0,0.15)', border: '1px solid rgba(232,160,0,0.3)', borderRadius: '100px', padding: '5px 14px', marginTop: '1.5rem' }}>
                   <span style={{ width: '6px', height: '6px', borderRadius: '50%', background: 'var(--accent)', display: 'inline-block' }} />
                   <span style={{ color: 'var(--accent)', fontSize: '0.65rem', fontWeight: '800', textTransform: 'uppercase', letterSpacing: '1.5px' }}>Visanix Impex Division</span>
@@ -53,30 +53,74 @@ export default function ImpexAboutClient() {
             </div>
 
             <div>
-              <span style={{ color: 'var(--accent)', fontWeight: '800', textTransform: 'uppercase', letterSpacing: '2px', fontSize: '0.85rem' }}>Our Story</span>
+              <span style={{ color: 'var(--accent)', fontWeight: '800', textTransform: 'uppercase', letterSpacing: '2px', fontSize: '0.85rem' }}>Our Business</span>
               <h2 style={{ fontSize: 'clamp(2rem, 5vw, 3rem)', margin: '1.5rem 0 2.5rem', lineHeight: '1.2' }}>
-                The Textile Arm of <span style={{ color: 'var(--accent)' }}>Visanix Global.</span>
+                Towel & Textile <span style={{ color: 'var(--accent)' }}>Supply Division.</span>
               </h2>
               <div style={{ position: 'relative', paddingLeft: '2rem', borderLeft: '2px solid var(--accent)', marginBottom: '2rem' }}>
                 <p style={{ fontSize: '1.2rem', lineHeight: '1.8', color: 'var(--text-main)', fontFamily: 'var(--font-outfit), sans-serif', fontStyle: 'italic' }}>
-                  &quot;Visanix Impex is the textile import division of Visanix Global — focused on sourcing and supplying premium microfiber towels, bath towels, and textile home products to retailers, hospitality businesses, and distributors across India.&quot;
+                  &quot;Visanix Impex, a division of Visanix Global, is engaged in the bulk sourcing and supply of towels, microfiber textiles and specialised cleaning fabrics.&quot;
                 </p>
               </div>
-              <p style={{ fontSize: '1.05rem', lineHeight: '1.8', color: 'var(--text-muted)', fontFamily: 'var(--font-outfit), sans-serif', marginBottom: '2.5rem' }}>
-                Based in Paschim Vihar, New Delhi, we combine our sourcing expertise with direct relationships with Chinese textile manufacturers. Our product range covers microfiber coral-velvet towels, polyester bath towels, baby hooded towels, car cleaning towels, kitchen towels, and custom jacquard patterned designs — all available for wholesale bulk supply.
+              <p style={{ fontSize: '1.05rem', lineHeight: '1.8', color: 'var(--text-muted)', fontFamily: 'var(--font-outfit), sans-serif', marginBottom: '1.5rem' }}>
+                With an established Indian sourcing network and an expanding international sourcing base, we aim to serve wholesalers, distributors, retailers, hospitality businesses and industrial buyers across India.
               </p>
-              <Link href="/impex/products" className="btn btn-primary" style={{ padding: '1rem 3rem' }}>View Catalogue</Link>
+              <p style={{ fontSize: '1.05rem', lineHeight: '1.8', color: 'var(--text-muted)', fontFamily: 'var(--font-outfit), sans-serif', marginBottom: '2.5rem' }}>
+                Our product portfolio includes cotton terry towels, microfiber automotive towels, household cleaning textiles and specialised microfiber fabrics.
+              </p>
+              <Link href="/impex/products" className="btn btn-primary" style={{ padding: '1rem 3rem' }}>View Product Range</Link>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      {/* Product Divisions */}
+      <section className="section-padding" style={{ background: 'var(--bg-light)' }}>
+        <div className="container">
+          <div style={{ textAlign: 'center', marginBottom: '5rem' }}>
+            <span style={{ color: 'var(--accent)', fontWeight: '800', textTransform: 'uppercase', letterSpacing: '2px', fontSize: '0.85rem' }}>Our Portfolio</span>
+            <h2 style={{ fontSize: '2.5rem', marginTop: '1rem' }}>Two Major <span style={{ color: 'var(--accent)' }}>Product Divisions.</span></h2>
+          </div>
+          <div style={{ display: 'grid', gridTemplateColumns: 'repeat(auto-fit, minmax(320px, 1fr))', gap: '2.5rem' }}>
+            <div className="glass-card" style={{ padding: '3rem', background: 'white' }}>
+              <div style={{ width: '70px', height: '70px', background: 'rgba(232,160,0,0.1)', borderRadius: '16px', display: 'flex', alignItems: 'center', justifyContent: 'center', fontSize: '2rem', marginBottom: '2rem' }}>🛁</div>
+              <h3 style={{ fontSize: '1.6rem', marginBottom: '1rem' }}>Cotton Terry Towels</h3>
+              <p style={{ color: 'var(--text-muted)', lineHeight: '1.8', fontSize: '1rem', marginBottom: '1.5rem', fontFamily: 'var(--font-outfit), sans-serif' }}>
+                Sourced through our established Indian supplier network. Serving hospitality, wholesale, retail, and institutional customers.
+              </p>
+              <div style={{ fontSize: '0.9rem', color: 'var(--text-muted)', fontFamily: 'var(--font-outfit), sans-serif', lineHeight: '1.8' }}>
+                <div style={{ marginBottom: '0.5rem' }}>• Cotton Bath Towels</div>
+                <div style={{ marginBottom: '0.5rem' }}>• Cotton Bath Sheets</div>
+                <div style={{ marginBottom: '0.5rem' }}>• Cotton Hand & Face Towels</div>
+                <div style={{ marginBottom: '0.5rem' }}>• Hotel & Hospitality Towels</div>
+                <div>• Cotton Kitchen Towels</div>
+              </div>
+            </div>
+
+            <div className="glass-card" style={{ padding: '3rem', background: 'white' }}>
+              <div style={{ width: '70px', height: '70px', background: 'rgba(232,160,0,0.1)', borderRadius: '16px', display: 'flex', alignItems: 'center', justifyContent: 'center', fontSize: '2rem', marginBottom: '2rem' }}>🚗</div>
+              <h3 style={{ fontSize: '1.6rem', marginBottom: '1rem' }}>Microfiber Textiles</h3>
+              <p style={{ color: 'var(--text-muted)', lineHeight: '1.8', fontSize: '1rem', marginBottom: '1.5rem', fontFamily: 'var(--font-outfit), sans-serif' }}>
+                Sourced through domestic and international manufacturing partners. Professional automotive, household, and sports applications.
+              </p>
+              <div style={{ fontSize: '0.9rem', color: 'var(--text-muted)', fontFamily: 'var(--font-outfit), sans-serif', lineHeight: '1.8' }}>
+                <div style={{ marginBottom: '0.5rem' }}>• Automotive Cleaning Towels</div>
+                <div style={{ marginBottom: '0.5rem' }}>• Household Cleaning Textiles</div>
+                <div style={{ marginBottom: '0.5rem' }}>• Sports & Bath Towels</div>
+                <div style={{ marginBottom: '0.5rem' }}>• Specialised Cleaning Fabrics</div>
+                <div>• Tear-Away Cleaning Rolls</div>
+              </div>
             </div>
           </div>
         </div>
       </section>
 
       {/* Pillars */}
-      <section className="section-padding" style={{ background: 'var(--bg-light)', borderTop: '1px solid var(--border)', borderBottom: '1px solid var(--border)' }}>
+      <section className="section-padding" style={{ background: 'white', borderTop: '1px solid var(--border)' }}>
         <div className="container">
           <div style={{ textAlign: 'center', marginBottom: '5rem' }}>
-            <span style={{ color: 'var(--accent)', fontWeight: '800', textTransform: 'uppercase', letterSpacing: '2px', fontSize: '0.85rem' }}>Our Values</span>
-            <h2 style={{ fontSize: '2.5rem', marginTop: '1rem' }}>Built on <span style={{ color: 'var(--accent)' }}>Reliability.</span></h2>
+            <span style={{ color: 'var(--accent)', fontWeight: '800', textTransform: 'uppercase', letterSpacing: '2px', fontSize: '0.85rem' }}>Our Approach</span>
+            <h2 style={{ fontSize: '2.5rem', marginTop: '1rem' }}>Built for <span style={{ color: 'var(--accent)' }}>B2B Supply.</span></h2>
           </div>
           <div style={{ display: 'grid', gridTemplateColumns: 'repeat(auto-fit, minmax(300px, 1fr))', gap: '3rem' }}>
             {pillars.map((p, i) => (
@@ -103,14 +147,14 @@ export default function ImpexAboutClient() {
             Ready to <span style={{ color: 'var(--accent)' }}>partner with us?</span>
           </h2>
           <p style={{ color: 'rgba(255,255,255,0.7)', fontSize: '1.1rem', marginBottom: '3rem', lineHeight: '1.7', fontFamily: 'var(--font-outfit), sans-serif' }}>
-            Get in touch for wholesale pricing, product samples, and bulk order details.
+            Contact us for bulk pricing, product specifications, and supply availability.
           </p>
           <div style={{ display: 'flex', gap: '2rem', justifyContent: 'center', flexWrap: 'wrap' }}>
             <Link href="/impex/contact" className="btn btn-primary" style={{ padding: '1.2rem 3.5rem' }}>Get In Touch</Link>
             <Link href="/impex/products" className="btn btn-outline" style={{ padding: '1.2rem 3.5rem', borderColor: 'white', color: 'white' }}
               onMouseEnter={e => { e.currentTarget.style.background = 'white'; e.currentTarget.style.color = 'var(--primary)'; }}
               onMouseLeave={e => { e.currentTarget.style.background = 'transparent'; e.currentTarget.style.color = 'white'; }}>
-              View Catalogue
+              View Products
             </Link>
           </div>
         </div>

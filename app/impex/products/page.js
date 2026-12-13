@@ -1,9 +1,9 @@
 import ImpexProducts from '../lib/products-client'
 
 export const metadata = {
-  title: 'Microfiber Towel Catalogue | Bath, Baby & Cleaning Towels Wholesale — Visanix Impex',
-  description: 'Wholesale microfiber towel catalogue — coral-velvet face towels, bath towels (70×140cm), baby hooded towels, car cleaning towels, and kitchen towels. All sizes available. Bulk supply across India. Visanix Impex.',
-  keywords: 'microfiber towel catalogue India, bath towel 70x140 wholesale, coral velvet face towel supplier, baby hooded towel importer India, cleaning towel bulk India, hotel towel wholesale supplier Delhi, 200 GSM microfiber face towel, 300 GSM bath towel India, 400 GSM microfiber towel, 500 GSM bath sheet wholesale, car cleaning towel 300 GSM India, microfiber towel catalogue Mumbai Bangalore Chennai, kitchen towel cotton gauze India',
+  title: 'Towel Product Catalogue | Cotton Terry & Microfiber Towels Bulk Supply — Visanix Impex',
+  description: 'Complete towel product catalogue — cotton terry bath towels, hotel towels, microfiber automotive cleaning towels, household cleaning textiles, and sports towels. Bulk supply across India. Visanix Impex.',
+  keywords: 'cotton terry towel catalogue India, microfiber towel catalogue India, bulk towel supplier catalogue, hotel towel wholesale India, automotive cleaning towel supplier, microfiber coral fleece towel, twisted loop drying towel, microfiber cleaning cloth supplier, cotton bath towel wholesale, hospitality towel supplier India, institutional towel supply catalogue',
   alternates: { canonical: 'https://www.visanixglobal.com/impex/products' },
 }
 

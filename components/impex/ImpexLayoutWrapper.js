@@ -17,7 +17,7 @@ export default function ImpexLayoutWrapper({ children }) {
         {children}
       </main>
       <ImpexFooter />
-      <WhatsAppButton />
+      <WhatsAppButton message="Hello! I would like to inquire about bulk towel and textile supply." />
       {!isCalculator && <ContactPopup />}
     </>
   );
