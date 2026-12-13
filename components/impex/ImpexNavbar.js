@@ -95,7 +95,7 @@ export default function ImpexNavbar() {
         }
         .im-topbar { background: var(--primary); height: 36px; display: flex; align-items: center; }
         .im-topbar-inner { display: flex; align-items: center; justify-content: space-between; width: 100%; height: 100%; gap: 1rem; }
-        .im-topbar-tag { display: flex; align-items: center; gap: 0.6rem; color: rgba(255,255,255,0.8); font-size: 0.7rem; font-weight: 700; letter-spacing: 0.5px; text-transform: uppercase; }
+        .im-topbar-tag { display: flex; align-items: center; gap: 0.6rem; color: rgba(255,255,255,0.8); font-size: 0.7rem; font-weight: 700; letter-spacing: 0.5px; text-transform: uppercase; white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
         .im-gold-dot { width: 8px; height: 8px; border-radius: 50%; background: var(--accent); box-shadow: 0 0 8px var(--accent), 0 0 14px var(--accent-glow); flex-shrink: 0; animation: imDotPulse 2s ease-in-out infinite; }
         @keyframes imDotPulse { 0%, 100% { opacity: 1; } 50% { opacity: 0.6; } }
         .im-topbar-contact { display: flex; align-items: center; gap: 1rem; }

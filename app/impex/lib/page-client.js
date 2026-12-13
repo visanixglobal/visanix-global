@@ -46,7 +46,7 @@ export default function ImpexHome() {
   return (
     <div>
       {/* Hero */}
-      <section style={{ minHeight: '88vh', background: 'var(--primary)', color: 'white', display: 'flex', flexDirection: 'column', justifyContent: 'center', alignItems: 'center', position: 'relative', overflow: 'hidden', padding: '0 0 120px', textAlign: 'center' }}>
+      <section style={{ minHeight: '88vh', background: 'var(--primary)', color: 'white', display: 'flex', flexDirection: 'column', justifyContent: 'center', alignItems: 'center', position: 'relative', overflow: 'hidden', textAlign: 'center' }}>
         {/* Background Images - Rotating */}
         {slideImages.map((bgImg, idx) => (
           <div key={idx} style={{
@@ -61,49 +61,65 @@ export default function ImpexHome() {
             transition: 'opacity 1.2s ease-in-out'
           }}></div>
         ))}
+
+        <style jsx>{`
+          .hero-inner { padding: 160px 0 60px; width: 100%; position: relative; z-index: 10; }
+          .hero-stats { width: 100%; position: relative; z-index: 4; padding: 40px 0 48px; border-top: 1px solid rgba(255,255,255,0.08); margin-top: 48px; }
+          .hero-stats-row { display: flex; justify-content: center; gap: 4rem; opacity: 0.7; max-width: 800px; margin: 0 auto; flex-wrap: wrap; }
+          @media (max-width: 768px) {
+            .hero-inner { padding: 120px 0 40px; }
+            .hero-stats { margin-top: 32px; padding: 24px 0 32px; }
+            .hero-stats-row { gap: 2rem; }
+          }
+          @media (max-width: 480px) {
+            .hero-inner { padding: 100px 0 32px; }
+            .hero-stats-row { gap: 1.5rem; }
+          }
+        `}</style>
         
         <div style={{ position: 'absolute', top: '20%', left: '10%', width: 'min(500px,80vw)', height: 'min(500px,80vw)', background: 'radial-gradient(circle, var(--accent-glow) 0%, transparent 70%)', filter: 'blur(100px)', opacity: 0.2, zIndex: 2, pointerEvents: 'none' }} />
-        <div className="container" style={{ position: 'relative', zIndex: 10 }}>
+
+        <div className="container hero-inner">
           <div style={{ maxWidth: '900px', margin: '0 auto' }}>
             <div style={{ display: 'inline-flex', alignItems: 'center', gap: '0.5rem', background: 'rgba(232,160,0,0.12)', border: '1px solid rgba(232,160,0,0.3)', borderRadius: '100px', padding: '6px 18px', marginBottom: '2rem' }}>
               <span style={{ width: '6px', height: '6px', borderRadius: '50%', background: 'var(--accent)', display: 'inline-block' }} />
               <span style={{ color: 'var(--accent)', fontWeight: '800', textTransform: 'uppercase', letterSpacing: '3px', fontSize: '0.65rem' }}>A Division of Visanix Global</span>
             </div>
 
-            <h1 style={{ color: 'white', fontSize: 'clamp(2.2rem, 6vw, 4.5rem)', marginBottom: '2rem', lineHeight: '1.1', letterSpacing: '-0.04em' }}>
+            <h1 style={{ color: 'white', fontSize: 'clamp(2rem, 6vw, 4.5rem)', marginBottom: '1.5rem', lineHeight: '1.1', letterSpacing: '-0.03em' }}>
               Towels & Cleaning Textiles<br />
               <div style={{ height: '1.4em', overflow: 'hidden', paddingBottom: '0.2em', marginTop: '0.5rem' }}>
                 <span key={textIndex} className="gradient-text rotate-text-enter" style={{ display: 'inline-block', paddingBottom: '0.1em' }}>
                   {rotatingTexts[textIndex]}
                 </span>
               </div>
-              <span style={{ fontSize: 'clamp(1.8rem, 5vw, 3.5rem)' }}>Bulk Supply Across India</span>
+              <span style={{ fontSize: 'clamp(1.6rem, 5vw, 3.5rem)' }}>Bulk Supply Across India</span>
             </h1>
 
-            <p style={{ fontSize: '1.2rem', color: 'rgba(255,255,255,0.9)', lineHeight: '1.7', maxWidth: '800px', margin: '0 auto 4rem', fontFamily: 'var(--font-outfit), sans-serif', fontWeight: '500' }}>
-              Visanix <span style={{ fontFamily: 'var(--font-montserrat), sans-serif', fontWeight: '600' }}>Impex</span> specialises in the bulk sourcing and supply of{' '}
+            <p style={{ fontSize: 'clamp(1rem, 2.5vw, 1.2rem)', color: 'rgba(255,255,255,0.9)', lineHeight: '1.7', maxWidth: '800px', margin: '0 auto 2.5rem', fontFamily: 'var(--font-outfit), sans-serif', fontWeight: '500' }}>
+              Visanix Impex specialises in the bulk sourcing and supply of{' '}
               <strong style={{ color: 'var(--accent)', fontWeight: '800' }}>cotton terry towels, microfiber towels and specialised cleaning textiles</strong>{' '}
               for wholesale, hospitality, automotive and institutional applications.
             </p>
 
-            <div style={{ display: 'flex', gap: '2rem', justifyContent: 'center', alignItems: 'center', flexWrap: 'wrap' }}>
-              <Link href="/impex/products" className="btn btn-primary" style={{ padding: '1.2rem 3.5rem' }}>Explore Our Products</Link>
-              <Link href="/impex/contact" style={{ color: 'white', fontWeight: '800', textTransform: 'uppercase', fontSize: '0.85rem', letterSpacing: '1.5px', display: 'flex', alignItems: 'center', gap: '0.75rem', borderBottom: '1px solid rgba(232,160,0,0.3)', paddingBottom: '4px', paddingTop: '4px', minHeight: '44px' }}>
+            <div style={{ display: 'flex', gap: '1.5rem', justifyContent: 'center', alignItems: 'center', flexWrap: 'wrap' }}>
+              <Link href="/impex/products" className="btn btn-primary" style={{ padding: '1.1rem 2.5rem' }}>Explore Our Products</Link>
+              <Link href="/impex/contact" style={{ color: 'white', fontWeight: '800', textTransform: 'uppercase', fontSize: '0.8rem', letterSpacing: '1.5px', display: 'flex', alignItems: 'center', gap: '0.75rem', borderBottom: '1px solid rgba(232,160,0,0.3)', paddingBottom: '4px', paddingTop: '4px', minHeight: '44px' }}>
                 Request Bulk Quotation <span style={{ color: 'var(--accent)', fontSize: '1.2rem' }}>→</span>
               </Link>
             </div>
           </div>
-        </div>
 
-        {/* Stats */}
-        <div className="container" style={{ position: 'absolute', bottom: '50px', left: 0, right: 0, zIndex: 4, pointerEvents: 'none' }}>
-          <div style={{ display: 'flex', justifyContent: 'center', gap: '6rem', opacity: 0.7, borderTop: '1px solid rgba(255,255,255,0.08)', paddingTop: '40px', maxWidth: '800px', margin: '0 auto', flexWrap: 'wrap' }}>
-            {[{ val: 'Established', label: 'Indian Sourcing' }, { val: 'Bulk', label: 'Supply Partner' }, { val: 'Pan-India', label: 'Distribution' }].map((s, i) => (
-              <div key={i} style={{ textAlign: 'center' }}>
-                <div style={{ fontSize: '1.6rem', fontWeight: '800', color: 'white' }}>{s.val}</div>
-                <div style={{ fontSize: '0.65rem', textTransform: 'uppercase', letterSpacing: '2px', color: 'var(--accent)', fontWeight: '700', marginTop: '4px' }}>{s.label}</div>
-              </div>
-            ))}
+          {/* Stats — now in flow, not absolute */}
+          <div className="hero-stats">
+            <div className="hero-stats-row">
+              {[{ val: 'Established', label: 'Indian Sourcing' }, { val: 'Bulk', label: 'Supply Partner' }, { val: 'Pan-India', label: 'Distribution' }].map((s, i) => (
+                <div key={i} style={{ textAlign: 'center' }}>
+                  <div style={{ fontSize: '1.4rem', fontWeight: '800', color: 'white' }}>{s.val}</div>
+                  <div style={{ fontSize: '0.65rem', textTransform: 'uppercase', letterSpacing: '2px', color: 'var(--accent)', fontWeight: '700', marginTop: '4px' }}>{s.label}</div>
+                </div>
+              ))}
+            </div>
           </div>
         </div>
       </section>
